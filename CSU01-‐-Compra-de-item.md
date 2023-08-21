@@ -1,1 +1,37 @@
-.
+# Identificação:
+
+CSU01
+
+# Função:
+
+Realizar a compra de um item
+
+# Atores:
+
+Comprador, sistema de pagamento
+
+# Prioridades:
+
+--
+
+# Pré-condição:
+
+Ter conta registrada e aprovada no site, --
+
+# Pós-condição:
+
+--
+
+# Fluxo principal
+
+* Comprador busca o item que deseja comprar
+* Comprador escolhe a quantidade do item
+* Comprador escolhe possíveis variações (cor, tamanho, entre outros)
+* Comprador adiciona o item ao carrinho
+* Caso o comprador não esteja logado, a página de login é aberta
+* Cliente abre o carrinho
+* Cliente confirma os produtos dentro do carrinho
+* Cliente escolhe a forma de pagamento, endereço de entrega, frete
+* Cliente confirma a compra
+* Sistema de compra gera uma nota fiscal e um código do pedido
+* Sistema envia para o e-mail cadastrado do cliente
