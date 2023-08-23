@@ -1,1 +1,33 @@
-.
+# Identificação:
+
+CSU03
+
+# Função:
+
+Devolver um item
+
+# Atores:
+
+Comprador, Sistema de verificação de devolução, Vendedor
+
+# Prioridade:
+
+Opcional
+
+# Pré-condição:
+
+Ter conta Verificada e Aprovada no site e ter realizado alguma compra
+
+# Pós-condição:
+
+Devolução é realizada
+
+# Fluxo Principal:
+* Comprador entra na aba de pedidos realizados
+* Comprador seleciona qual compra deseja devolver
+* Comprador seleciona os motivos da devolução
+* Vendedor é notificado que o Comprador deseja fazer uma devolução
+* Sistema de verificação de devolução analisa o caso
+* Sistema de verificação de devolução aprova a devolução
+* Comprador recebe o dinheiro de volta
+* Comprador devolve o item ao vendedor
