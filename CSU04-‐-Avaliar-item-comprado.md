@@ -8,7 +8,7 @@ Avaliar item comprado
 
 # Atores:
 
-Comprador, Sistema de verificação de avaliação
+Comprador
 
 # Prioridade:
 
