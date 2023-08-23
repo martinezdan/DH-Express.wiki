@@ -6,15 +6,15 @@ CSU02
 
 Realizer a venda de um item
 
-#Atores:
+# Atores:
 
 Vendedor, sistema de verificação de anúncio
 
-#Prioridade:
+# Prioridade:
 
 --
 
-#Pré Condição:
+# Pré Condição:
 
 Ter conta Verificada e Aprovada no site
 
