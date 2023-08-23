@@ -35,7 +35,4 @@ Anúncio é criado
 * Sistema de verificação de anúncio analisa o anúncio
 
 
-
- 
-![CSU03](https://github.com/martinezdan/DH-Express/assets/79681311/ddcb3c85-fed3-4c13-b477-6ad0fa422841)
 ![CSU02](https://github.com/martinezdan/DH-Express/assets/79681311/f5b4cd47-6bb0-438e-9c2a-c2a82279c6a2)
