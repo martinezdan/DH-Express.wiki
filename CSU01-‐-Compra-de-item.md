@@ -34,4 +34,6 @@ Pedido aprovado com sucesso
 * Cliente escolhe a forma de pagamento, endereço de entrega, frete
 * Cliente confirma a compra
 * Sistema de pagamento gera uma nota fiscal e um código do pedido
-* Sistema de pagamento envia para o e-mail cadastrado do cliente
+* Sistema de pagamento envia para o e-mail cadastrado 
+
+![Compra de item](https://github.com/martinezdan/DH-Express/assets/79681311/a9251aa0-52ec-423b-bcfa-3be5c611e479)
