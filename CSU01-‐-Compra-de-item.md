@@ -22,7 +22,7 @@ Ter conta registrada e aprovada no site, --
 
 Pedido aprovado com sucesso
 
-# Fluxo principal
+# Fluxo principal:
 
 * Comprador busca o item que deseja comprar
 * Comprador escolhe a quantidade do item
