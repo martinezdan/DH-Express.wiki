@@ -13,6 +13,7 @@ Vendedor, Sistema de verificação de anúncio
 # Prioridade:
 
 Opcional
+![CSU03](https://github.com/martinezdan/DH-Express/assets/79681311/8ab2ce3a-f12b-4dda-8eca-e5e0fd332567)
 
 # Pré-condição:
 
