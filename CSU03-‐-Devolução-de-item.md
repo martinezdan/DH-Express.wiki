@@ -32,3 +32,6 @@ Devolução é realizada
 * Comprador seleciona o método de reembolso (Estorno, Pix, Crédito no site)
 * Comprador devolve o item ao vendedor
 * Comprador recebe o dinheiro de volta
+
+![UseCaseDiagram1](https://github.com/martinezdan/DH-Express/assets/79681311/8ca1a25f-5150-498e-9065-58de09298ad3)
+
