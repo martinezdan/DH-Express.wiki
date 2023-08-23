@@ -14,11 +14,11 @@ Vendedor, Sistema de verificação de anúncio
 
 Opcional
 
-# Pré-Condição:
+# Pré-condição:
 
 Ter conta Verificada e Aprovada no site
 
-# Pós-Condição:
+# Pós-condição:
 
 Anúncio é criado
 
