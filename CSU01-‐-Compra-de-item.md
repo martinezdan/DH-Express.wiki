@@ -20,7 +20,7 @@ Ter conta registrada e aprovada no site, --
 
 # Pós-condição:
 
---
+Pedido aprovado com sucesso
 
 # Fluxo principal
 
