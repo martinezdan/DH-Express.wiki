@@ -29,5 +29,6 @@ Devolução é realizada
 * Vendedor é notificado que o Comprador deseja fazer uma devolução
 * Sistema de verificação de devolução analisa o caso
 * Sistema de verificação de devolução aprova a devolução
-* Comprador recebe o dinheiro de volta
+* Comprador seleciona o método de reembolso (Estorno, Pix, Crédito no site)
 * Comprador devolve o item ao vendedor
+* Comprador recebe o dinheiro de volta
