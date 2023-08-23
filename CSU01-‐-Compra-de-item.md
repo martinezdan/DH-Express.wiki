@@ -10,9 +10,9 @@ Realizar a compra de um item
 
 Comprador, sistema de pagamento
 
-# Prioridades:
+# Prioridade:
 
---
+Opcional
 
 # Pré-condição:
 
