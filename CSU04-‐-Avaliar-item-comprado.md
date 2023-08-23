@@ -28,6 +28,8 @@ Avaliação é registrada
 * Comprador dá uma nota de 0 a 5 para o produto
 * Comprador opta por deixar ou não um comentário
 
+![Avaliação de item comprado](https://github.com/martinezdan/DH-Express/assets/79681311/a44bc5e8-6b03-49a8-9e30-844a451e24de)
+
 
 
  
