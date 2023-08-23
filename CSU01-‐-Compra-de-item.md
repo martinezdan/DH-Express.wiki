@@ -33,5 +33,5 @@ Pedido aprovado com sucesso
 * Cliente confirma os produtos dentro do carrinho
 * Cliente escolhe a forma de pagamento, endereço de entrega, frete
 * Cliente confirma a compra
-* Sistema de compra gera uma nota fiscal e um código do pedido
-* Sistema envia para o e-mail cadastrado do cliente
+* Sistema de pagamento gera uma nota fiscal e um código do pedido
+* Sistema de pagamento envia para o e-mail cadastrado do cliente
