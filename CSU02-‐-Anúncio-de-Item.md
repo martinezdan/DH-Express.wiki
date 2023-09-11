@@ -36,3 +36,9 @@ Anúncio é criado
 
 
 ![CSU02](https://github.com/martinezdan/DH-Express/assets/79681311/f5b4cd47-6bb0-438e-9c2a-c2a82279c6a2)
+
+
+![ClassDiagram1](https://github.com/martinezdan/DH-Express/assets/83316563/b28e90ac-c4b8-4e75-9650-b5a38a575922)
+
+
+
