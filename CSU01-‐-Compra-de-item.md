@@ -37,3 +37,7 @@ Pedido aprovado com sucesso
 * Sistema de pagamento envia para o e-mail cadastrado 
 
 ![Compra de item](https://github.com/martinezdan/DH-Express/assets/79681311/a9251aa0-52ec-423b-bcfa-3be5c611e479)
+
+![1](https://github.com/martinezdan/DH-Express/assets/79681311/dedaf8f2-0ad1-4033-9d57-58239d664860)
+
+
