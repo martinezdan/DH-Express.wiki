@@ -20,6 +20,8 @@ Ter conta Verificada e Aprovada no site e ter realizado alguma compra
 
 # Pós-condição:
 
+
+
 Avaliação é registrada
 
 # Fluxo Principal:
@@ -29,6 +31,10 @@ Avaliação é registrada
 * Comprador opta por deixar ou não um comentário
 
 ![Avaliação de item comprado](https://github.com/martinezdan/DH-Express/assets/79681311/a44bc5e8-6b03-49a8-9e30-844a451e24de)
+
+![ClassDiagram2](https://github.com/martinezdan/DH-Express/assets/83316563/84564f79-3805-42c7-80c1-9db7f72acbeb)
+
+
 
 
 
