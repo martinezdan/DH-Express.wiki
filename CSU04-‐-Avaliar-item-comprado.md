@@ -32,7 +32,12 @@ Avaliação é registrada
 
 ![Avaliação de item comprado](https://github.com/martinezdan/DH-Express/assets/79681311/a44bc5e8-6b03-49a8-9e30-844a451e24de)
 
+
 ![ClassDiagram2](https://github.com/martinezdan/DH-Express/assets/83316563/84564f79-3805-42c7-80c1-9db7f72acbeb)
+
+
+![Sequencia Avalia](https://github.com/martinezdan/DH-Express/assets/83316563/04e6a0f8-3737-49c4-9493-00317ca4454e)
+
 
 
 
