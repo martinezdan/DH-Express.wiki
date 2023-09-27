@@ -41,4 +41,7 @@ Anúncio é criado
 ![ClassDiagram1](https://github.com/martinezdan/DH-Express/assets/83316563/b28e90ac-c4b8-4e75-9650-b5a38a575922)
 
 
+![Sequencia Vendedor](https://github.com/martinezdan/DH-Express/assets/83316563/9e625f19-506d-4b6e-804e-2a64e49e3131)
+
+
 
