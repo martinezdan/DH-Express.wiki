@@ -40,6 +40,5 @@ Pedido aprovado com sucesso
 
 ![1](https://github.com/martinezdan/DH-Express/assets/79681311/dedaf8f2-0ad1-4033-9d57-58239d664860)
 
-![SequenceDiagram1](https://github.com/martinezdan/DH-Express/assets/79681311/d141d2a5-179c-40ac-807d-d73cf8f0ee06)
-
+![SequenceDiagram1](https://github.com/martinezdan/DH-Express/assets/79681311/ab0b1759-ed86-4f2b-a407-1dc109ddc0d8)
 
