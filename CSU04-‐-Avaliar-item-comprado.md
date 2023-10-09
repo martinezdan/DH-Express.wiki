@@ -39,6 +39,7 @@ Avaliação é registrada
 ![Sequencia Avalia](https://github.com/martinezdan/DH-Express/assets/83316563/04e6a0f8-3737-49c4-9493-00317ca4454e)
 
 
+![Avaliação de itens](https://github.com/martinezdan/DH-Express/assets/83316563/3ca22f1b-7158-43e2-b5ac-d851a07c4f1d)
 
 
 
