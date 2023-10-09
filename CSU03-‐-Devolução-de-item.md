@@ -39,4 +39,7 @@ Devolução é realizada
 
 ![SequenceDiagram1](https://github.com/martinezdan/DH-Express/assets/79681311/733856e5-6bbe-460f-b617-377467292cc5)
 
+![Devolução de itens](https://github.com/martinezdan/DH-Express/assets/83316563/c7d111c2-2748-4611-a3a2-10b66913b01e)
+
+
 
