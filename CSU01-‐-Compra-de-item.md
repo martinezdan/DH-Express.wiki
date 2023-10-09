@@ -42,3 +42,6 @@ Pedido aprovado com sucesso
 
 ![SequenceDiagram1](https://github.com/martinezdan/DH-Express/assets/79681311/ab0b1759-ed86-4f2b-a407-1dc109ddc0d8)
 
+![Compra de itens ](https://github.com/martinezdan/DH-Express/assets/83316563/d8563cce-88c0-45c8-a556-52c022179654)
+
+
