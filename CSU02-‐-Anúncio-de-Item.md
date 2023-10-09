@@ -45,4 +45,8 @@ Anúncio é criado
 ![SequenceDiagram1 1](https://github.com/martinezdan/DH-Express/assets/83316563/c16ed8ad-2e8b-4640-bf44-451f1370ba44)
 
 
+![Anuncio de itens ](https://github.com/martinezdan/DH-Express/assets/83316563/9ec30ce4-ca9b-4418-abab-165092c76320)
+
+
+
 
