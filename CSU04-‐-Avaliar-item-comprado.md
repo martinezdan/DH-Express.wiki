@@ -41,6 +41,7 @@ Avaliação é registrada
 
 ![Avaliação de itens](https://github.com/martinezdan/DH-Express/assets/83316563/3ca22f1b-7158-43e2-b5ac-d851a07c4f1d)
 
+![ActivityDiagram2](https://github.com/martinezdan/DH-Express/assets/83316563/f295b07a-661c-4eec-8a4a-133d6094d73e)
 
 
 
