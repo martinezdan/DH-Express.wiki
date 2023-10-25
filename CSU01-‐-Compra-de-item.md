@@ -44,4 +44,7 @@ Pedido aprovado com sucesso
 
 ![Compra de itens ](https://github.com/martinezdan/DH-Express/assets/83316563/d8563cce-88c0-45c8-a556-52c022179654)
 
+![ActivityDiagram4](https://github.com/martinezdan/DH-Express/assets/83316563/a7b30010-994b-4e49-9040-2c7c44b85e72)
+
+
 
