@@ -47,6 +47,8 @@ Anúncio é criado
 
 ![Anuncio de itens ](https://github.com/martinezdan/DH-Express/assets/83316563/9ec30ce4-ca9b-4418-abab-165092c76320)
 
+![ActivityDiagram3](https://github.com/martinezdan/DH-Express/assets/83316563/1b052293-ec31-40f0-ace1-256112e4d9f2)
+
 
 
 
